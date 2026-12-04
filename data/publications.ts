@@ -56,7 +56,7 @@ export const publications: Publication[] = [
     indexes: ["SCIE", "Scopus"],
   },
   {
-    id: "jang-triv-net", date: "2026-01-01", year: 2026, type: "journal", status: "Minor revision",
+    id: "jang-triv-net", date: "2026-01-01", year: 2026, type: "journal", status: "Accepted",
     correspondingAuthors: ["Taegeun Oh"],
     authors: "Sungjun Jang and Taegeun Oh",
     title: "TriV-Net: Multi-Task Learning Network for Triple Visual Perception using UAV Imagery",
