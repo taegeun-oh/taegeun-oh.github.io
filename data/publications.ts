@@ -61,6 +61,8 @@ export const publications: Publication[] = [
     authors: "Sungjun Jang and Taegeun Oh",
     title: "TriV-Net: Multi-Task Learning Network for Triple Visual Perception using UAV Imagery",
     venue: "Image and Vision Computing",
+    details: "Accepted December 2026",
+    codeUrl: "https://github.com/vailab-oh/vailab-repo/tree/main/UxV/Vision-AI/TriV-Net-UAV-Perception",
     indexes: ["SCIE", "Scopus"],
   },
   {
